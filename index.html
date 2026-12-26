@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dawn Balloon 3D · 清晨热气球 3D</title>
+<meta name="description" content="Pilot a hot-air balloon through golden rings across six morning skies. A gentle 3D game with no time limit.">
+<link rel="canonical" href="https://collections.byteonchain.com/dawn-balloon-3d/">
+<meta property="og:url" content="https://collections.byteonchain.com/dawn-balloon-3d/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dawn Balloon 3D · 清晨热气球 3D">
+<meta property="og:description" content="Catch the morning breeze and fly through golden rings.">
+<meta property="og:image" content="https://collections.byteonchain.com/dawn-balloon-3d/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dawn Balloon 3D · 清晨热气球 3D">
+<meta name="twitter:description" content="A gentle flight through six morning skies.">
+<meta name="twitter:image" content="https://collections.byteonchain.com/dawn-balloon-3d/og.jpg">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+<!-- Google Analytics -->
+</head>
+<body class="home">
+<div id="sky"></div><div id="wash"></div>
+<header>
+<a href="https://collections.byteonchain.com/" aria-label="Back to Collections"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span>Collections</span></a>
+<button id="sound" aria-label="Mute"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M16 9q3 3 0 6m3-9q6 6 0 12"/></svg></button>
+<button id="expand" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+</header>
+<main id="intro">
+<div class="ornament"><svg viewBox="0 0 52 32"><path d="M2 25h48M14 25a12 12 0 0 1 24 0M26 2v6M5 16l5 2m37-2-5 2M11 7l4 5m26-5-4 5M16 30h20"/></svg></div>
+<h1>Dawn <br>Balloon<sup>3D</sup></h1>
+<div class="cn">清晨热气球</div>
+<p>Hold to rise · Release to sink · Steer with <b id="keys">← →</b><small id="zh">按住上升 · 松开下降 · 左右键转向</small></p>
+<button class="primary" id="play"><span class="triangle"></span>Start flight <span>开始飞行</span></button>
+<div class="hint">Press any key or tap · 按任意键或轻触</div>
+</main>
+<section id="hud">
+<div id="stats"></div><div id="wind">Wind 风 <i><em></em></i><b></b></div>
+<div id="guide"></div>
+</section>
+<div id="notice"></div>
+<section id="results">
+<div id="stars"></div>
+<h2>Level clear · 过关</h2><div id="name"></div>
+<div id="numbers"></div>
+<button class="primary" id="next">Next level <span>下一关</span></button>
+<button id="share">↓ &nbsp; Share card · 分享卡片</button>
+<div class="hint">Press any key / tap to continue · 点任意键继续下一关</div>
+</section>
+<div id="wechat" hidden><img alt="Flight card"><button>Long press to save · 长按保存　×</button></div>
+<script type="module" src="main.js"></script>
+</body></html>
